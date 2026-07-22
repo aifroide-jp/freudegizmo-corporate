@@ -1,0 +1,80 @@
+# ==========================================================================
+# フロイデギズモ .htaccess (Xserver)
+# WordPress インストール後、ドキュメントルートに配置
+# ==========================================================================
+
+# セキュリティヘッダー
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# HTTPS強制 (Xserver SSL)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} !on
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# www なしに統一
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^www\.freudegizmo\.com [NC]
+    RewriteRule ^(.*)$ https://freudegizmo.com/$1 [R=301,L]
+</IfModule>
+
+# Gzip 圧縮
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+# ブラウザキャッシュ
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+</IfModule>
+
+# wp-config.php アクセス禁止
+<Files wp-config.php>
+    order allow,deny
+    deny from all
+</Files>
+
+# xmlrpc.php アクセス禁止（ブルートフォース対策）
+<Files xmlrpc.php>
+    order allow,deny
+    deny from all
+</Files>
+
+# .htaccess 自身へのアクセス禁止
+<Files .htaccess>
+    order allow,deny
+    deny from all
+</Files>
+
+# ディレクトリリスティング無効
+Options -Indexes
+
+# WordPress パーマリンク
+# BEGIN WordPress
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+    RewriteBase /
+    RewriteRule ^index\.php$ - [L]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . /index.php [L]
+</IfModule>
+# END WordPress
