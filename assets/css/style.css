@@ -316,6 +316,21 @@ button {
 .hero__inner {
   position: relative;
   z-index: 1;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: var(--space-2xl);
+}
+
+.hero__visual {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-pictogram {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
 }
 
 .hero__label {
@@ -1222,6 +1237,18 @@ button {
 
   .hero {
     padding: var(--space-3xl) 0;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__visual {
+    margin-top: var(--space-xl);
+  }
+
+  .hero-pictogram {
+    max-width: 240px;
   }
 
   .services-grid,

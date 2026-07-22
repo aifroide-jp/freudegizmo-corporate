@@ -56,12 +56,54 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container hero__inner">
-        <span class="hero__label">FREUDE GIZMO</span>
-        <h1 class="hero__title">生成AIで、<br>地場のDXに伴走する<br>制作会社</h1>
-        <p class="hero__subtitle">アクセシビリティ対応のWeb制作、生成AIを活用したDX推進、IT人材育成。北九州・福岡の企業と自治体に、生成AI時代のデジタル変革を届けます。</p>
-        <div class="hero__actions">
-          <a href="contact/" class="btn btn--primary">お問合せ <span class="btn__arrow" aria-hidden="true">&rarr;</span></a>
-          <a href="services/" class="btn btn--outline">事業内容を見る</a>
+        <div class="hero__content">
+          <span class="hero__label">FREUDE GIZMO</span>
+          <h1 class="hero__title">生成AIで、<br>地場のDXに伴走する<br>制作会社</h1>
+          <p class="hero__subtitle">アクセシビリティ対応のWeb制作、生成AIを活用したDX推進、IT人材育成。北九州・福岡の企業と自治体に、生成AI時代のデジタル変革を届けます。</p>
+          <div class="hero__actions">
+            <a href="contact/" class="btn btn--primary">お問合せ <span class="btn__arrow" aria-hidden="true">&rarr;</span></a>
+            <a href="services/" class="btn btn--outline">事業内容を見る</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <svg class="hero-pictogram" viewBox="0 0 440 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="220" cy="220" r="170" stroke="var(--color-accent)" stroke-width="1.5" stroke-dasharray="4 8" opacity="0.35"/>
+            <line x1="220" y1="220" x2="220" y2="50" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.5"/>
+            <line x1="220" y1="220" x2="367.3" y2="305" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.5"/>
+            <line x1="220" y1="220" x2="72.7" y2="305" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.5"/>
+
+            <!-- Center: Generative AI node -->
+            <circle cx="220" cy="220" r="52" fill="var(--color-navy-600)" stroke="var(--color-accent)" stroke-width="2"/>
+            <g transform="translate(220 220)" stroke="var(--color-white)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M0 -16 L-14 9 M0 -16 L14 9 M-14 9 L14 9"/>
+              <circle cx="0" cy="-16" r="3.4" fill="var(--color-white)"/>
+              <circle cx="-14" cy="9" r="3.4" fill="var(--color-white)"/>
+              <circle cx="14" cy="9" r="3.4" fill="var(--color-white)"/>
+            </g>
+
+            <!-- Top satellite: Web / Accessibility -->
+            <circle cx="220" cy="50" r="42" fill="var(--color-navy-700)" stroke="var(--color-white)" stroke-width="1.5" opacity="0.9"/>
+            <g transform="translate(220 50)" stroke="var(--color-white)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="-15" y="-12" width="30" height="22" rx="2"/>
+              <line x1="-15" y1="-5" x2="15" y2="-5"/>
+              <circle cx="-10" cy="-8.5" r="1.2" fill="var(--color-white)" stroke="none"/>
+            </g>
+
+            <!-- Bottom-right satellite: DX -->
+            <circle cx="367.3" cy="305" r="42" fill="var(--color-navy-700)" stroke="var(--color-white)" stroke-width="1.5" opacity="0.9"/>
+            <g transform="translate(367.3 305)" stroke="var(--color-white)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M-14 14 L-14 -14 M-14 14 L14 14"/>
+              <path d="M-9 6 L-1 -4 L5 1 L13 -9"/>
+              <path d="M6 -9 L13 -9 L13 -2"/>
+            </g>
+
+            <!-- Bottom-left satellite: IT人材育成 -->
+            <circle cx="72.7" cy="305" r="42" fill="var(--color-navy-700)" stroke="var(--color-white)" stroke-width="1.5" opacity="0.9"/>
+            <g transform="translate(72.7 305)" stroke="var(--color-white)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M-15 -3 L0 -10 L15 -3 L0 4 Z"/>
+              <path d="M-7 0 L-7 8 Q0 12.5 7 8 L7 0"/>
+            </g>
+          </svg>
         </div>
       </div>
     </section>
