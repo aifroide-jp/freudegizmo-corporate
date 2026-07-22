@@ -3,12 +3,12 @@
    ========================================================================== */
 
 :root {
-  --color-navy-900: #0f1b33;
-  --color-navy-800: #1a2744;
-  --color-navy-700: #253a5e;
-  --color-navy-600: #2d4a7a;
-  --color-navy-500: #3d6cb9;
-  --color-navy-400: #5a8ad4;
+  --color-navy-900: #0d2818;
+  --color-navy-800: #123a22;
+  --color-navy-700: #1a4f2e;
+  --color-navy-600: #2e7d5b;
+  --color-navy-500: #1f7a4d;
+  --color-navy-400: #4aab73;
   --color-white: #ffffff;
   --color-gray-50: #f8f9fa;
   --color-gray-100: #f1f3f5;
@@ -395,6 +395,16 @@ button {
   color: var(--color-navy-800);
 }
 
+.hero .btn--primary {
+  background: var(--color-navy-600);
+  color: var(--color-white);
+}
+
+.hero .btn--primary:hover {
+  background: var(--color-navy-700);
+  color: var(--color-white);
+}
+
 .btn--outline {
   background: transparent;
   color: var(--color-white);
@@ -497,7 +507,7 @@ button {
 
 .service-card {
   background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
+  border: 1px solid var(--color-gray-500);
   border-radius: var(--radius-md);
   padding: var(--space-2xl);
   transition: box-shadow var(--transition), transform var(--transition);
