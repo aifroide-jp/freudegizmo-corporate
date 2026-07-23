@@ -81,7 +81,7 @@
     </section>
 
     <!-- Works -->
-    <section class="section" aria-labelledby="works-heading">
+    <section class="section section--white" aria-labelledby="works-heading">
       <div class="container">
         <div class="section__header">
           <span class="section__label">Works</span>
