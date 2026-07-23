@@ -415,10 +415,6 @@ button {
   background: var(--color-gray-50);
 }
 
-.section--white {
-  background: var(--color-white);
-}
-
 .section--navy {
   background: var(--color-navy-400);
   color: var(--color-navy-900);
